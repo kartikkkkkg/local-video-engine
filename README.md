@@ -24,9 +24,9 @@ Story bank (160 stories) → Ollama qwen3:32b writes scene scripts
 ```sh
 git clone https://github.com/kartikkkkkg/local-video-engine.git ~/video-engine
 cd ~/video-engine
-brew install python@3.12 ffmpeg
-python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
+brew install python@3.12 ffmpeg uv
+uv venv --python 3.12 .venv && source .venv/bin/activate
+uv pip install -r requirements.txt
 time python3 make_reel.py --story K001 --bank stories/proof_k001.json --voice-file voice-auditions/K001-full-narration-V1.mp3
 open output/K001.mp4
 python3 queue.py run --batch 1        # must refuse: no approval yet

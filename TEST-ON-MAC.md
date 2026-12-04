@@ -13,25 +13,30 @@ git clone https://github.com/kartikkkkkg/local-video-engine.git ~/video-engine
 2. Open Terminal on the Mac and paste:
 
 ```sh
-brew install python@3.12 ffmpeg
+brew install python@3.12 ffmpeg uv
 cd ~/video-engine
-python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
+uv venv --python 3.12 .venv
+source .venv/bin/activate
+uv pip install -r requirements.txt
 time python3 make_reel.py --story K001 --bank stories/proof_k001.json --voice-file voice-auditions/K001-full-narration-V1.mp3
 open output/K001.mp4
 ```
 
-(If `brew` is missing, install Homebrew first from brew.sh, then rerun.)
+(If `brew` is missing, install Homebrew first from brew.sh, then rerun. `uv` is used instead of `python3 -m venv` + `pip` because a broken Homebrew Python can fail at the `ensurepip` step and leave the venv without pip — uv bypasses that entirely. If you already created a broken `.venv`, delete it first: `rm -rf .venv`.)
 
 **What you should see:** the command prints JSON ending with `"pass": true`, and the video plays — a 29-second Hindi Kahani reel, Lakshman story art with a narrator rig gesturing and lip-syncing in the corner, captions, music. The `time` output is your Mini's first real benchmark (my small VM took 169 seconds; your M5 Pro should be far faster — send me the number).
 
 3. Test the approve-once gate:
 
+Run these one at a time (no trailing comments — interactive zsh passes `#` text as arguments):
+
 ```sh
-python3 queue.py run --batch 1        # must REFUSE: no prototype approval yet
-python3 queue.py approve --story K001 # locks the template
+python3 queue.py run --batch 1
+python3 queue.py approve --story K001
 python3 queue.py status
 ```
+
+The first must refuse with "No prototype approval found". The second locks the template.
 
 If the first command refuses and the second locks, the gate works exactly as designed.
 

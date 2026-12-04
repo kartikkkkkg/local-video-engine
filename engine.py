@@ -663,7 +663,20 @@ def template_hash(cfg):
     core = {k: cfg[k] for k in ("character_pack", "voice", "language", "motion", "output", "lane") if k in cfg}
     return hashlib.sha256(json.dumps(core, sort_keys=True).encode()).hexdigest()[:16]
 
+def _require_deps():
+    missing = []
+    for mod, pkg in (("PIL", "pillow"), ("numpy", "numpy")):
+        try:
+            __import__(mod)
+        except ImportError:
+            missing.append(pkg)
+    if missing:
+        raise RuntimeError(
+            "Missing Python packages: " + ", ".join(missing) + ". Fix: activate the venv, then run "
+            "`pip install -r requirements.txt` (or with uv: `uv pip install pillow numpy`).")
+
 def run_story(story, cfg, outdir, title=None):
+    _require_deps()
     os.makedirs(outdir, exist_ok=True)
     workdir = os.path.join(outdir, "_work_" + story["id"])
     os.makedirs(workdir, exist_ok=True)
