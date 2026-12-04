@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "K001",
+    "hook_roman": "Lakshman 14 saal soye kyun nahi?",
+    "hook_en": "Why did Lakshman not sleep for fourteen years?",
+    "title": "Lakshman Ka Jagran",
+    "tradition": "Ramayan",
+    "beats": [
+      "Vanvaas mein har raat Lakshman jhopdi ke bahar pehra dete the.",
+      "Ek raat Nidra Devi unke paas aayi aur sone ko kaha.",
+      "Lakshman ne kaha, meri neend meri patni Urmila ko de do, taaki main Ram-Sita ki raksha kar sakoon.",
+      "Urmila dono ki neend soi, aur Lakshman chaudah saal jaagte rahe."
+    ],
+    "answer": "Lakshman ne apni neend Urmila ko de di taaki woh Ram aur Sita ki raksha kar sakein.",
+    "sensitivity": "Folk telling of the Ramayan tradition; label as folk telling and treat all figures respectfully."
+  },
+  {
+    "id": "K002",
+    "hook_roman": "Hanuman ji ne pahad kyun uthaya tha?",
+    "hook_en": "Why did Hanuman lift a mountain?",
+    "title": "Sanjeevani Pahad",
+    "tradition": "Ramayan",
+    "beats": [
+      "Yuddh mein Lakshman ghayal ho gaye aur vaidya ne Sanjeevani booti maangi.",
+      "Hanuman Himalaya gaye par booti pehchan nahi paaye.",
+      "Samay kam tha, isliye woh poora pahad uthakar le aaye.",
+      "Vaidya ne booti chuni aur Lakshman theek ho gaye."
+    ],
+    "answer": "Hanuman booti pehchan nahi paaye, isliye samay bachane ke liye poora pahad le aaye.",
+    "sensitivity": "Respectful telling; keep focus on devotion and urgency, no graphic injury detail."
+  },
+  {
+    "id": "K003",
+    "hook_roman": "Shabari ke ber Ram ne kyun khaye?",
+    "hook_en": "Why did Ram eat Shabari's berries?",
+    "title": "Shabari Ke Ber",
+    "tradition": "Ramayan",
+    "beats": [
+      "Shabari saalon se Ram ke aane ki raah dekhti thi.",
+      "Woh har ber chakhkar meetha wala Ram ke liye rakhti thi.",
+      "Ram aaye aur prem se uske ber khaye.",
+      "Ram ne bataya, bhakti mein prem dekha jaata hai, jaat ya sthiti nahi."
+    ],
+    "answer": "Ram ne Shabari ke prem aur bhakti ko dekha, isliye uske ber khaye.",
+    "sensitivity": "Respectful; celebrate devotion and equality."
+  },
+  {
+    "id": "K004",
+    "hook_roman": "Jatayu ne Ravan se ladne ki himmat kaise ki?",
+    "hook_en": "How did Jatayu dare to fight Ravan?",
+    "title": "Jatayu Ka Balidan",
+    "tradition": "Ramayan",
+    "beats": [
+      "Ravan Sita ko le ja raha tha aur Jatayu ne use dekha.",
+      "Budha Jatayu jaanta tha woh Ravan se kamzor hai.",
+      "Phir bhi woh Sita ko bachane ke liye aage badha.",
+      "Usne Ram ko Sita ke jaane ki disha batai aur pran diye."
+    ],
+    "answer": "Jatayu ne kartavya aur prem ke liye apni jaan ki parwah nahi ki.",
+    "sensitivity": "Respectful; no graphic violence detail, focus on courage and duty."
+  },
+  {
+    "id": "K005",
+    "hook_roman": "Kevat ne Ram ko naav mein kyun bithaya?",
+    "hook_en": "Why did Kevat ferry Ram across the river?",
+    "title": "Kevat Ki Naav",
+    "tradition": "Ramayan",
+    "beats": [
+      "Vanvaas ke raaste mein Ram Ganga kinare pahunche.",
+      "Kevat ne pehle Ram ke charan dhone ki baat kahi.",
+      "Ram ne uski bhakti samjhi aur muskurakar haan kaha.",
+      "Kevat ne unhe nadi paar karayi aur kuch maanga nahi."
+    ],
+    "answer": "Kevat ne bhakti se Ram ko paar karaya aur badle mein kuch nahi maanga.",
+    "sensitivity": "Respectful; folk-loved episode, focus on devotion and humility."
+  },
+  {
+    "id": "K006",
+    "hook_roman": "Ram ne Shiv dhanush kaise toda?",
+    "hook_en": "How did Ram break Shiva's bow?",
+    "title": "Sita Swayamvar",
+    "tradition": "Ramayan",
+    "beats": [
+      "Sita ke swayamvar mein Shiv dhanush uthana shart thi.",
+      "Bade-bade raja dhanush hila bhi nahi paaye.",
+      "Ram ne shaanti se dhanush uthaya aur pratyanchha chadhayi.",
+      "Dhanush toot gaya aur Ram-Sita ka vivah tay hua."
+    ],
+    "answer": "Ram ne sahaj shakti aur vinamrata se dhanush uthaya, aur woh toot gaya.",
+    "sensitivity": "Respectful; focus on strength with humility."
+  },
+  {
+    "id": "K007",
+    "hook_roman": "Ram ko 14 saal ka vanvaas kyun mila?",
+    "hook_en": "Why did Ram get fourteen years of exile?",
+    "title": "Vanvaas Ka Vachan",
+    "tradition": "Ramayan",
+    "beats": [
+      "Dashrath ne Kaikeyi ko do var dene ka vachan diya tha.",
+      "Kaikeyi ne Bharat ke liye rajya aur Ram ke liye vanvaas maanga.",
+      "Ram ne pita ke vachan ko apna dharm maana.",
+      "Woh bina virodh vanvaas ke liye nikal pade."
+    ],
+    "answer": "Ram ne pita ke vachan ki raksha ke liye vanvaas sweekar kiya.",
+    "sensitivity": "Respectful; avoid mocking any figure, focus on duty and promise-keeping."
+  },
+  {
+    "id": "K008",
+    "hook_roman": "Kaikeyi ne do var kyun maange?",
+    "hook_en": "Why did Kaikeyi ask for two boons?",
+    "title": "Kaikeyi Ke Var",
+    "tradition": "Ramayan",
+    "beats": [
+      "Kaikeyi ne yuddh mein Dashrath ki jaan bachayi thi.",
+      "Dashrath ne khush hokar use do var diye the.",
+      "Baad mein Manthara ke behkave mein Kaikeyi ne var maange.",
+      "Un varon se Ram ko vanvaas aur Bharat ko rajya mila."
+    ],
+    "answer": "Kaikeyi ne purane varon ka upyog kiya, jisse Ram ko vanvaas mila.",
+    "sensitivity": "Respectful; present Manthara's influence without caricature or mockery."
+  },
+  {
+    "id": "K009",
+    "hook_roman": "Hanuman ne Lanka mein aag kyun lagayi?",
+    "hook_en": "Why did Hanuman set Lanka ablaze?",
+    "title": "Lanka Dahan",
+    "tradition": "Ramayan",
+    "beats": [
+      "Hanuman Sita ka sandesh lekar Ravan ke darbar gaye.",
+      "Ravan ne unki poonchh mein aag lagane ka aadesh diya.",
+      "Hanuman ne usi aag se Lanka ke mehlon ko jalaya.",
+      "Yeh Ravan ko chetaavni thi ki ahankar ka ant nikat hai."
+    ],
+    "answer": "Ravan ke aadesh ki aag ko Hanuman ne uske ahankar ki chetaavni bana diya.",
+    "sensitivity": "Respectful; no graphic detail, focus on message over destruction."
+  },
+  {
+    "id": "K010",
+    "hook_roman": "Vibhishan Ram ki sharan kyun aaye?",
+    "hook_en": "Why did Vibhishan seek Ram's refuge?",
+    "title": "Vibhishan Ki Sharan",
+    "tradition": "Ramayan",
+    "beats": [
+      "Vibhishan ne Ravan ko Sita ko lautane ki salah di.",
+      "Ravan ne gusse mein unki baat thukra di.",
+      "Vibhishan dharm ke paksh mein Ram ke paas aaye.",
+      "Ram ne unhe sharan di aur mitra maana."
+    ],
+    "answer": "Vibhishan ne dharm ko bhai ke ahankar se upar rakha.",
+    "sensitivity": "Respectful; focus on choosing dharma over loyalty to wrongdoing."
+  },
+  {
+    "id": "K011",
+    "hook_roman": "Kumbhkaran 6 mahine kyun sota tha?",
+    "hook_en": "Why did Kumbhkaran sleep for six months?",
+    "title": "Kumbhkaran Ki Neend",
+    "tradition": "Ramayan",
+    "beats": [
+      "Kumbhkaran ne Brahma se var maangne mein galti ki.",
+      "Indrasan ki jagah uske munh se Nidrasan nikal gaya.",
+      "Use lambe samay tak sone ka var mil gaya.",
+      "Woh chhah mahine sota aur ek din jaagta tha."
+    ],
+    "answer": "Kumbhkaran ki jeebh fisalne se use lambe sone ka var mil gaya.",
+    "sensitivity": "Folk-loved telling; keep tone gentle, no mockery."
+  },
+  {
+    "id": "K012",
+    "hook_roman": "Surpanakha Ram ke paas kyun aayi thi?",
+    "hook_en": "Why did Surpanakha come to Ram?",
+    "title": "Surpanakha Ka Aana",
+    "tradition": "Ramayan",
+    "beats": [
+      "Van mein Surpanakha ne Ram ko dekha.",
+      "Woh unse vivah ka prastaav lekar aayi.",
+      "Ram ne vinamrata se mana kiya kyunki woh Sita ke saath the.",
+      "Is ghatna ke baad Lanka se takraav ki neev padi."
+    ],
+    "answer": "Surpanakha vivah ka prastaav lekar aayi, Ram ne maryada se mana kiya.",
+    "sensitivity": "Respectful; avoid mockery or graphic detail, focus on maryada."
+  },
+  {
+    "id": "K013",
+    "hook_roman": "Ram Setu mein gilhari ne kya kiya tha?",
+    "hook_en": "What did the squirrel do for Ram Setu?",
+    "title": "Gilhari Ka Yogdaan",
+    "tradition": "Ramayan",
+    "beats": [
+      "Vanar sena samundar par pul bana rahi thi.",
+      "Ek chhoti gilhari ret mein lotkar pul par jhaadti thi.",
+      "Vanaron ne uska mazaak udaya par Ram ne use saraha.",
+      "Ram ne kaha, prem se kiya chhota kaam bhi bada hota hai."
+    ],
+    "answer": "Gilhari ne apni shakti bhar ret jhaadkar pul mein yogdaan diya.",
+    "sensitivity": "Folk telling; label as folk telling, focus on small efforts mattering."
+  },
+  {
+    "id": "K014",
+    "hook_roman": "Hanuman Sita ko angoothi kyun le gaye?",
+    "hook_en": "Why did Hanuman carry a ring to Sita?",
+    "title": "Ram Ki Angoothi",
+    "tradition": "Ramayan",
+    "beats": [
+      "Sita Lanka mein Ram ke sandesh ki raah dekh rahi thi.",
+      "Hanuman Ram ki angoothi lekar Ashok Vatika pahunche.",
+      "Angoothi dekhkar Sita ko vishwas hua ki sandesh saccha hai.",
+      "Hanuman ne Ram ke aane ka bharosa dilaya."
+    ],
+    "answer": "Angoothi Ram ke sandesh ka pramaan thi, isliye Hanuman use le gaye.",
+    "sensitivity": "Respectful; focus on hope and trust."
+  },
+  {
+    "id": "K015",
+    "hook_roman": "Bharat ne khadau singhasan par kyun rakhi?",
+    "hook_en": "Why did Bharat place sandals on the throne?",
+    "title": "Bharat Ki Khadau",
+    "tradition": "Ramayan",
+    "beats": [
+      "Bharat ko rajya mila par woh Ram ko hi raja maante the.",
+      "Woh Ram ko manane van gaye par Ram vachan se bandhe the.",
+      "Bharat Ram ki khadau lekar Ayodhya laute.",
+      "Unhone khadau ko singhasan par rakhkar rajya chalaya."
+    ],
+    "answer": "Bharat ne khadau ko Ram ka prateek maankar rajya unke naam chalaya.",
+    "sensitivity": "Respectful; focus on brotherly devotion and selflessness."
+  },
+  {
+    "id": "K016",
+    "hook_roman": "Sita ji ko agnipariksha kyun deni padi?",
+    "hook_en": "Why did Sita have to face the fire test?",
+    "title": "Agnipariksha",
+    "tradition": "Ramayan",
+    "beats": [
+      "Yuddh ke baad Sita Ram ke saamne aayi.",
+      "Samaj ke sandeh ko door karne ke liye agnipariksha hui.",
+      "Agni dev ne Sita ki pavitrata ka pramaan diya.",
+      "Sita surakshit bahar aayi aur sabke sandeh mit gaye."
+    ],
+    "answer": "Agnipariksha se Sita ki pavitrata sabke saamne siddh hui.",
+    "sensitivity": "Handle with great respect; focus on divine proof and Sita's dignity, never question her character."
+  },
+  {
+    "id": "K017",
+    "hook_roman": "Lakshman rekha kya thi?",
+    "hook_en": "What was the Lakshman Rekha?",
+    "title": "Lakshman Rekha",
+    "tradition": "Ramayan",
+    "beats": [
+      "Ram ke peeche jaane se pehle Lakshman ne jhopdi ke chaaron or rekha kheenchi.",
+      "Unhone Sita se kaha, is rekha ke bahar mat jaana.",
+      "Ravan bhikshuk ke vesh mein aaya aur Sita ko bahar bulaya.",
+      "Rekha paar karte hi Ravan Sita ko le gaya."
+    ],
+    "answer": "Lakshman rekha Sita ki suraksha ke liye kheenchi gayi thi.",
+    "sensitivity": "Folk-loved telling; respectful, focus on protection and caution."
+  },
+  {
+    "id": "K018",
+    "hook_roman": "Ahalya ko shrap se mukti kaise mili?",
+    "hook_en": "How was Ahalya freed from her curse?",
+    "title": "Ahalya Uddhar",
+    "tradition": "Ramayan",
+    "beats": [
+      "Ahalya shrap ke kaaran patthar bani padi thi.",
+      "Vishvamitra Ram ko us ashram le gaye.",
+      "Ram ke charan sparsh se shrap khatm ho gaya.",
+      "Ahalya ne Ram ko pranam kiya aur mukti paayi."
+    ],
+    "answer": "Ram ke charan sparsh se Ahalya ko shrap se mukti mili.",
+    "sensitivity": "Respectful; focus on compassion and redemption."
+  },
+  {
+    "id": "K019",
+    "hook_roman": "Shravan Kumar ne apne mata-pita ko kaise uthaya?",
+    "hook_en": "How did Shravan Kumar carry his parents?",
+    "title": "Shravan Kumar",
+    "tradition": "Ramayan",
+    "beats": [
+      "Shravan ke mata-pita andhe the aur teerth jaana chahte the.",
+      "Shravan ne unhe kandhe par tokri mein bithaya.",
+      "Woh unhe teerth yatra par le gaya.",
+      "Uska prem aaj bhi mata-pita ki seva ka udaharan hai."
+    ],
+    "answer": "Shravan ne mata-pita ko kandhe par uthakar teerth karaya.",
+    "sensitivity": "Respectful; no graphic detail, focus on service to parents."
+  },
+  {
+    "id": "K020",
+    "hook_roman": "Baal Hanuman ne Surya ko phal kyun samjha?",
+    "hook_en": "Why did child Hanuman mistake the sun for a fruit?",
+    "title": "Baal Hanuman",
+    "tradition": "Ramayan",
+    "beats": [
+      "Bachpan mein Hanuman ko bhookh lagi thi.",
+      "Unhone aakash mein laal Surya ko paka phal samjha.",
+      "Woh use khaane ke liye aakash ki or ud gaye.",
+      "Devtaon ne unhe roka aur vardaan diye."
+    ],
+    "answer": "Baal Hanuman ne Surya ko paka hua phal samajh liya tha.",
+    "sensitivity": "Respectful and gentle; focus on innocence and divine gifts."
+  },
+  {
+    "id": "K021",
+    "hook_roman": "Karna ne kavach kyun daan kiya?",
+    "hook_en": "Why did Karna give away his armour?",
+    "title": "Karna Ka Daan",
+    "tradition": "Mahabharat",
+    "beats": [
+      "Karna ke paas janm se kavach aur kundal the.",
+      "Indra brahman vesh mein unhe maangne aaye.",
+      "Karna jaante the yeh unki suraksha hai, phir bhi daan kar diya.",
+      "Unka daan unki veerta aur udaarta ka pramaan bana."
+    ],
+    "answer": "Karna ne apna vachan aur daan-dharm nibhane ke liye kavach de diya.",
+    "sensitivity": "Respectful; focus on generosity and keeping one's word."
+  },
+  {
+    "id": "K022",
+    "hook_roman": "Eklavya ne angootha kyun diya?",
+    "hook_en": "Why did Eklavya give his thumb?",
+    "title": "Eklavya Ki Guru Dakshina",
+    "tradition": "Mahabharat",
+    "beats": [
+      "Eklavya ne Dronacharya ki murti ke saamne dhanush seekha.",
+      "Dronacharya ne use apna shishya maanne se pehle dakshina maangi.",
+      "Eklavya ne bina hichak apna angootha de diya.",
+      "Uska tyag guru bhakti ka prasiddh udaharan bana."
+    ],
+    "answer": "Eklavya ne guru dakshina mein apna angootha de diya.",
+    "sensitivity": "Respectful; discuss guru dakshina thoughtfully, no graphic detail."
+  },
+  {
+    "id": "K023",
+    "hook_roman": "Bheeshma ko iccha-mrityu ka vardaan kaise mila?",
+    "hook_en": "How did Bhishma get the boon of choosing his death?",
+    "title": "Bheeshma Pratigya",
+    "tradition": "Mahabharat",
+    "beats": [
+      "Devvrat ne pita ke liye aajeevan brahmacharya ki pratigya li.",
+      "Unki pratigya sunkar devta prasann hue.",
+      "Unhone Devvrat ko iccha-mrityu ka vardaan diya.",
+      "Tab se woh Bheeshma kahlaye."
+    ],
+    "answer": "Bheeshma ko unki kathor pratigya ke kaaran iccha-mrityu ka vardaan mila.",
+    "sensitivity": "Respectful; focus on sacrifice for a parent's happiness."
+  },
+  {
+    "id": "K024",
+    "hook_roman": "Arjun ko Geeta ka updesh kyun mila?",
+    "hook_en": "Why did Arjun receive the Gita's teaching?",
+    "title": "Geeta Updesh",
+    "tradition": "Mahabharat",
+    "beats": [
+      "Kurukshetra mein Arjun apno ko dekhkar moh mein pad gaye.",
+      "Unhone dhanush rakh diya aur ladne se mana kiya.",
+      "Krishna ne unhe karm aur dharm ka updesh diya.",
+      "Arjun ka moh toota aur woh kartavya ke liye khade hue."
+    ],
+    "answer": "Arjun ke moh ko door karne ke liye Krishna ne Geeta ka updesh diya.",
+    "sensitivity": "Respectful; focus on duty, clarity and inner strength."
+  },
+  {
+    "id": "K025",
+    "hook_roman": "Draupadi ki raksha Krishna ne kaise ki?",
+    "hook_en": "How did Krishna protect Draupadi?",
+    "title": "Draupadi Raksha",
+    "tradition": "Mahabharat",
+    "beats": [
+      "Sabha mein Draupadi ne Krishna ko pukaara.",
+      "Krishna ne unki laaj ki raksha ki.",
+      "Sabha ke sab log hairan reh gaye.",
+      "Draupadi ka vishwas aur Krishna ki kripa sabke saamne aayi."
+    ],
+    "answer": "Draupadi ke vishwas par Krishna ne unki raksha ki.",
+    "sensitivity": "Handle with great respect; no graphic or humiliating detail, focus on faith and divine protection."
+  },
+  {
+    "id": "K026",
+    "hook_roman": "Yudhishthir ne aadha sach kyun bola?",
+    "hook_en": "Why did Yudhishthir speak a half-truth?",
+    "title": "Ashwatthama Ka Satya",
+    "tradition": "Mahabharat",
+    "beats": [
+      "Yuddh mein Dronacharya ko rokna zaroori tha.",
+      "Bheem ne Ashwatthama naam ke haathi ko maara tha.",
+      "Yudhishthir ne kaha, Ashwatthama maara gaya, haathi ya manushya nahi jaanta.",
+      "Is aadhe sach se Dronacharya ne shastra rakh diye."
+    ],
+    "answer": "Yudhishthir ne yuddh rokne ke liye aadha sach bola, jiski keemat unhe chukani padi.",
+    "sensitivity": "Respectful; present moral complexity honestly, no mockery."
+  },
+  {
+    "id": "K027",
+    "hook_roman": "Abhimanyu chakravyuh mein kaise ghuse?",
+    "hook_en": "How did Abhimanyu enter the Chakravyuha?",
+    "title": "Abhimanyu Aur Chakravyuh",
+    "tradition": "Mahabharat",
+    "beats": [
+      "Abhimanyu ne maa ke garbh mein chakravyuh todna seekha tha.",
+      "Woh vyuh mein ghusna jaante the, nikalna nahi.",
+      "Pandavon ke liye woh veerta se vyuh mein ghuse.",
+      "Unki veerta aaj bhi yaad ki jaati hai."
+    ],
+    "answer": "Abhimanyu vyuh mein ghusna jaante the, isliye woh aage badhe.",
+    "sensitivity": "Respectful; no graphic violence detail, focus on courage."
+  },
+  {
+    "id": "K028",
+    "hook_roman": "Krishna Arjun ke sarathi kyun bane?",
+    "hook_en": "Why did Krishna become Arjun's charioteer?",
+    "title": "Krishna Sarathi",
+    "tradition": "Mahabharat",
+    "beats": [
+      "Yuddh se pehle Duryodhan aur Arjun dono Krishna ke paas gaye.",
+      "Krishna ne ek or sena aur doosri or swayam ko chunaav diya.",
+      "Arjun ne bina shastra wale Krishna ko chuna.",
+      "Krishna Arjun ke sarathi bane aur Geeta sunayi."
+    ],
+    "answer": "Arjun ne sena ke badle Krishna ko chuna, isliye Krishna sarathi bane.",
+    "sensitivity": "Respectful; focus on choosing wisdom over force."
+  },
+  {
+    "id": "K029",
+    "hook_roman": "Kunti ne Karna ko sach kab bataya?",
+    "hook_en": "When did Kunti tell Karna the truth?",
+    "title": "Kunti Ka Satya",
+    "tradition": "Mahabharat",
+    "beats": [
+      "Yuddh se pehle Kunti Karna ke paas gayi.",
+      "Unhone bataya ki Karna unke sabse bade putra hain.",
+      "Karna ne kaha, woh Duryodhan ka saath nahi chhod sakte.",
+      "Unhone Kunti ko vachan diya ki Arjun ke siva kisi Pandav ko nahi marenge."
+    ],
+    "answer": "Kunti ne yuddh se pehle Karna ko unke janm ka sach bataya.",
+    "sensitivity": "Respectful; focus on a mother's pain and Karna's loyalty."
+  },
+  {
+    "id": "K030",
+    "hook_roman": "Vidur ne Pandavon ko kya salah di thi?",
+    "hook_en": "What advice did Vidur give the Pandavas?",
+    "title": "Vidur Neeti",
+    "tradition": "Mahabharat",
+    "beats": [
+      "Vidur Hastinapur ke sabse samajhdar mantri the.",
+      "Unhone Pandavon ko Lakshagriha ke khatre ki chetaavni di.",
+      "Pandav surang se surakshit nikal gaye.",
+      "Vidur ki neeti ne unki jaan bachayi."
+    ],
+    "answer": "Vidur ne Pandavon ko aane wale khatre ki chetaavni dekar bachaya.",
+    "sensitivity": "Respectful; focus on wisdom and foresight."
+  },
+  {
+    "id": "K031",
+    "hook_roman": "Shakuni ke paase khaas kyun the?",
+    "hook_en": "Why were Shakuni's dice special?",
+    "title": "Shakuni Ke Paase",
+    "tradition": "Mahabharat",
+    "beats": [
+      "Shakuni chaupar khelne mein maahir tha.",
+      "Uske paase uski marzi se girte the, aisi katha hai.",
+      "Juye ke khel mein Pandav sab haar gaye.",
+      "Yeh katha juye ke bure parinaam ki chetaavni deti hai."
+    ],
+    "answer": "Shakuni ke paase uske paksh mein girte the, isliye Pandav haar gaye.",
+    "sensitivity": "Folk-loved telling; present gambling as a warning, never glorify it."
+  },
+  {
+    "id": "K032",
+    "hook_roman": "Barbarik ke teen baan kya the?",
+    "hook_en": "What were Barbarik's three arrows?",
+    "title": "Barbarik Ke Teen Baan",
+    "tradition": "Mahabharat",
+    "beats": [
+      "Barbarik ke paas teen divya baan the.",
+      "Pehla baan lakshya chunta, doosra nishan lagata, teesra nasht karta.",
+      "Krishna ne uski shakti ko yuddh ka santulan bigaadne wala maana.",
+      "Barbarik ne apna sheesh daan karke yuddh dekha."
+    ],
+    "answer": "Barbarik ke teen baan yuddh ka parinaam akele badal sakte the.",
+    "sensitivity": "Folk telling; label as folk telling, respectful, no graphic detail."
+  },
+  {
+    "id": "K033",
+    "hook_roman": "Arjun ne machhli ki aankh kaise bedhi?",
+    "hook_en": "How did Arjun pierce the fish's eye?",
+    "title": "Draupadi Swayamvar",
+    "tradition": "Mahabharat",
+    "beats": [
+      "Swayamvar mein paani mein dekhkar machhli ki aankh bedhni thi.",
+      "Bade-bade raja nishana chook gaye.",
+      "Arjun ne ekagrata se nishana lagaya.",
+      "Draupadi ka vivah Arjun se tay hua."
+    ],
+    "answer": "Arjun ne ekagrata aur abhyaas se machhli ki aankh bedhi.",
+    "sensitivity": "Respectful; focus on concentration and skill."
+  },
+  {
+    "id": "K034",
+    "hook_roman": "Pandav agyaatvaas mein kahan rahe?",
+    "hook_en": "Where did the Pandavas spend their year in hiding?",
+    "title": "Agyaatvaas",
+    "tradition": "Mahabharat",
+    "beats": [
+      "Vanvaas ke baad Pandavon ko ek saal chhupkar rehna tha.",
+      "Woh Virat nagar mein alag-alag vesh mein rahe.",
+      "Arjun Brihannala bankar nritya sikhate the.",
+      "Saal poora hone par unhone apna parichay diya."
+    ],
+    "answer": "Pandav Virat nagar mein vesh badalkar agyaatvaas mein rahe.",
+    "sensitivity": "Respectful; focus on patience and cleverness."
+  },
+  {
+    "id": "K035",
+    "hook_roman": "Bheem aur Hidimba ki katha kya hai?",
+    "hook_en": "What is the story of Bheem and Hidimba?",
+    "title": "Hidimba Katha",
+    "tradition": "Mahabharat",
+    "beats": [
+      "Van mein Pandavon ki mulaqat Hidimba se hui.",
+      "Hidimba ne Bheem se vivah kiya.",
+      "Unke putra Ghatotkach hue.",
+      "Hidimba ne Pandavon ki raksha mein madad ki."
+    ],
+    "answer": "Hidimba ne Bheem se vivah kiya aur Pandavon ki sahayata ki.",
+    "sensitivity": "Respectful; focus on love, loyalty and help in hardship."
+  },
+  {
+    "id": "K036",
+    "hook_roman": "Ghatotkach ne Pandavon ki madad kaise ki?",
+    "hook_en": "How did Ghatotkach help the Pandavas?",
+    "title": "Ghatotkach Ka Yogdaan",
+    "tradition": "Mahabharat",
+    "beats": [
+      "Yuddh mein Ghatotkach Pandavon ke paksh mein aaye.",
+      "Unki shakti se Kaurav sena pareshan ho gayi.",
+      "Karna ko apna divya astra unpar chalana pada.",
+      "Isse Arjun ki jaan bach gayi."
+    ],
+    "answer": "Ghatotkach ke kaaran Karna ka divya astra Arjun par nahi chala.",
+    "sensitivity": "Respectful; no graphic detail, focus on sacrifice and strategy."
+  },
+  {
+    "id": "K037",
+    "hook_roman": "Yudhishthir ke saath swarg tak kutta kyun gaya?",
+    "hook_en": "Why did a dog follow Yudhishthir to heaven?",
+    "title": "Dharma Ka Kutta",
+    "tradition": "Mahabharat",
+    "beats": [
+      "Ant mein Yudhishthir ke saath ek kutta chalta raha.",
+      "Swarg ke dwar par kutte ko rokne ko kaha gaya.",
+      "Yudhishthir ne kutte ko chhodkar swarg jaane se mana kiya.",
+      "Kutta swayam Dharma dev nikla aur Yudhishthir ki pariksha poori hui."
+    ],
+    "answer": "Yudhishthir ne wafadar saathi ko chhodne se mana kiya, yahi unka dharm tha.",
+    "sensitivity": "Respectful; focus on loyalty and compassion."
+  },
+  {
+    "id": "K038",
+    "hook_roman": "Arjun Brihannala kyun bane?",
+    "hook_en": "Why did Arjun become Brihannala?",
+    "title": "Brihannala Vesh",
+    "tradition": "Mahabharat",
+    "beats": [
+      "Agyaatvaas mein pehchan chhupana zaroori tha.",
+      "Arjun ko nritya aur sangeet ka vardaan mila tha.",
+      "Woh Brihannala bankar Virat ki beti ko nritya sikhate the.",
+      "Saal ke ant mein unhone apna asal roop dikhaya."
+    ],
+    "answer": "Arjun ne agyaatvaas mein pehchan chhupane ke liye Brihannala ka vesh liya.",
+    "sensitivity": "Respectful; focus on humility and patience."
+  },
+  {
+    "id": "K039",
+    "hook_roman": "Krishna shanti doot bankar kyun gaye?",
+    "hook_en": "Why did Krishna go as a peace messenger?",
+    "title": "Shanti Prastaav",
+    "tradition": "Mahabharat",
+    "beats": [
+      "Yuddh rokne ke liye Krishna Hastinapur gaye.",
+      "Unhone Pandavon ke liye sirf paanch gaon maange.",
+      "Duryodhan ne sui ki nok barabar bhoomi dene se bhi mana kiya.",
+      "Tab yuddh taalna mushkil ho gaya."
+    ],
+    "answer": "Krishna ne yuddh rokne ke liye paanch gaon ka prastaav rakha tha.",
+    "sensitivity": "Respectful; focus on peace efforts before war."
+  },
+  {
+    "id": "K040",
+    "hook_roman": "Krishna ne yuddh rokne ki koshish kaise ki?",
+    "hook_en": "How did Krishna try to stop the war?",
+    "title": "Yuddh Rokne Ki Koshish",
+    "tradition": "Mahabharat",
+    "beats": [
+      "Krishna ne dono pakshon ko samjhaya.",
+      "Unhone Duryodhan ko ahankar chhodne ko kaha.",
+      "Duryodhan apni zid par ada raha.",
+      "Ant mein yuddh hua, jiska parinaam sabke liye dukhdayi raha."
+    ],
+    "answer": "Krishna ne samjhakar yuddh rokne ki poori koshish ki thi.",
+    "sensitivity": "Respectful; focus on peace, avoid glorifying war."
+  },
+  {
+    "id": "K041",
+    "hook_roman": "Krishna makhan chor kyun kahlaye?",
+    "hook_en": "Why was Krishna called the butter thief?",
+    "title": "Makhan Chor",
+    "tradition": "Krishna lila",
+    "beats": [
+      "Baal Krishna ko makhan bahut pasand tha.",
+      "Woh gopiyon ke ghar se makhan chura kar khate the.",
+      "Gopiyan Yashoda se shikayat karti thi.",
+      "Yashoda unki shararat par muskura deti thi."
+    ],
+    "answer": "Baal Krishna makhan chura kar khate the, isliye makhan chor kahlaye.",
+    "sensitivity": "Respectful and joyful; focus on childhood mischief and love."
+  },
+  {
+    "id": "K042",
+    "hook_roman": "Krishna ne Govardhan parvat kyun uthaya?",
+    "hook_en": "Why did Krishna lift Govardhan hill?",
+    "title": "Govardhan Leela",
+    "tradition": "Krishna lila",
+    "beats": [
+      "Indra ke ghamand se Braj mein tez baarish hui.",
+      "Log aur pashu baadh se pareshan ho gaye.",
+      "Krishna ne Govardhan parvat ungli par uthaya.",
+      "Sab parvat ke neeche surakshit rahe aur Indra ka ghamand toota."
+    ],
+    "answer": "Krishna ne Braj ko baarish se bachane ke liye Govardhan uthaya.",
+    "sensitivity": "Respectful; focus on protection and humility over pride."
+  },
+  {
+    "id": "K043",
+    "hook_roman": "Krishna Kaliya naag par kyun naache?",
+    "hook_en": "Why did Krishna dance on Kaliya?",
+    "title": "Kaliya Mardan",
+    "tradition": "Krishna lila",
+    "beats": [
+      "Kaliya naag ne Yamuna ka paani zehreela kar diya tha.",
+      "Krishna nadi mein kood gaye aur Kaliya se lade.",
+      "Woh uske fan par naachne lage.",
+      "Kaliya ne haar maankar nadi chhod di aur paani saaf ho gaya."
+    ],
+    "answer": "Krishna ne Yamuna ko zehar se mukt karne ke liye Kaliya ko haraya.",
+    "sensitivity": "Respectful; focus on protecting nature and people."
+  },
+  {
+    "id": "K044",
+    "hook_roman": "Krishna ko Putna se kisne bachaya?",
+    "hook_en": "Who saved Krishna from Putna?",
+    "title": "Putna Katha",
+    "tradition": "Krishna lila",
+    "beats": [
+      "Kansa ne baal Krishna ko maarne Putna ko bheja.",
+      "Putna zeher lagakar doodh pilane aayi.",
+      "Krishna ne uska zeher bhi piya aur use mukti di.",
+      "Gokul ke log Krishna ki divya shakti dekhkar hairan hue."
+    ],
+    "answer": "Krishna ki divya shakti ne Putna ke zeher ko beasar kar diya.",
+    "sensitivity": "Respectful; no graphic detail, focus on divine protection."
+  },
+  {
+    "id": "K045",
+    "hook_roman": "Yashoda ne Krishna ke munh mein kya dekha?",
+    "hook_en": "What did Yashoda see in Krishna's mouth?",
+    "title": "Brahmand Darshan",
+    "tradition": "Krishna lila",
+    "beats": [
+      "Krishna ne mitti khaayi to Yashoda ne munh khulwaya.",
+      "Munh ke andar unhe poora brahmand dikhai diya.",
+      "Yashoda hairan reh gayi.",
+      "Krishna ne maya se woh drishya bhula diya."
+    ],
+    "answer": "Yashoda ne Krishna ke munh mein poora brahmand dekha.",
+    "sensitivity": "Respectful; focus on wonder and a mother's love."
+  },
+  {
+    "id": "K046",
+    "hook_roman": "Sudama Krishna ke paas kya lekar gaye?",
+    "hook_en": "What did Sudama take to Krishna?",
+    "title": "Sudama Ke Chawal",
+    "tradition": "Krishna lila",
+    "beats": [
+      "Sudama gareeb the par Krishna ke bachpan ke mitra the.",
+      "Woh mutthi bhar chawal lekar Dwarka gaye.",
+      "Krishna ne prem se chawal khaye.",
+      "Sudama ke ghar lautne par unki gareebi door ho gayi."
+    ],
+    "answer": "Sudama mutthi bhar chawal lekar gaye, Krishna ne prem se sweekar kiye.",
+    "sensitivity": "Respectful; focus on friendship beyond wealth."
+  },
+  {
+    "id": "K047",
+    "hook_roman": "Krishna ki bansuri sunkar kya hota tha?",
+    "hook_en": "What happened when Krishna played the flute?",
+    "title": "Bansuri Ki Dhun",
+    "tradition": "Krishna lila",
+    "beats": [
+      "Krishna ki bansuri ki dhun Braj mein goonjti thi.",
+      "Gopiyan aur pashu us dhun mein kho jaate the.",
+      "Bansuri prem aur bhakti ka prateek bani.",
+      "Aaj bhi bansuri Krishna ki pehchan hai."
+    ],
+    "answer": "Krishna ki bansuri prem aur bhakti ki dhun thi.",
+    "sensitivity": "Respectful and devotional; focus on music and devotion."
+  },
+  {
+    "id": "K048",
+    "hook_roman": "Kansa ka ant kaise hua?",
+    "hook_en": "How did Kansa's tyranny end?",
+    "title": "Kansa Ka Ant",
+    "tradition": "Krishna lila",
+    "beats": [
+      "Kansa Mathura ka atyachari raja tha.",
+      "Krishna aur Balaram Mathura aaye.",
+      "Krishna ne Kansa ko harakar Mathura ko mukti dilayi.",
+      "Logon ne chain ki saans li."
+    ],
+    "answer": "Krishna ne atyachari Kansa ko harakar Mathura ko mukti dilayi.",
+    "sensitivity": "Respectful; no graphic detail, focus on ending tyranny."
+  },
+  {
+    "id": "K049",
+    "hook_roman": "Krishna ne Sudarshan chakra kab uthaya?",
+    "hook_en": "When did Krishna raise the Sudarshan Chakra?",
+    "title": "Sudarshan Chakra",
+    "tradition": "Krishna lila",
+    "beats": [
+      "Krishna ne yuddh mein shastra na uthane ka vachan diya tha.",
+      "Bheeshma ke baanon se Arjun ghayal ho rahe the.",
+      "Krishna ne vachan todkar chakra uthaya.",
+      "Bheeshma ne unke prem ko samjha aur shastra rakhe."
+    ],
+    "answer": "Arjun ko bachane ke liye Krishna ne apna vachan todkar chakra uthaya.",
+    "sensitivity": "Respectful; focus on devotion and protecting a friend."
+  },
+  {
+    "id": "K050",
+    "hook_roman": "Rukmini ne Krishna ko patra kyun likha?",
+    "hook_en": "Why did Rukmini write a letter to Krishna?",
+    "title": "Rukmini Ka Patra",
+    "tradition": "Krishna lila",
+    "beats": [
+      "Rukmini ka vivah unki marzi ke khilaf tay ho raha tha.",
+      "Unhone Krishna ko patra likhkar madad maangi.",
+      "Krishna samay par aaye aur unhe le gaye.",
+      "Rukmini-Krishna ka vivah prem aur sahas ki katha bana."
+    ],
+    "answer": "Rukmini ne apni marzi ke liye Krishna ko patra likha tha.",
+    "sensitivity": "Respectful; focus on courage and choice."
+  },
+  {
+    "id": "K051",
+    "hook_roman": "Krishna aur Arjun dost kaise bane?",
+    "hook_en": "How did Krishna and Arjun become friends?",
+    "title": "Krishna-Arjun Dosti",
+    "tradition": "Krishna lila",
+    "beats": [
+      "Krishna aur Arjun rishtedaar bhi the aur mitra bhi.",
+      "Dono ne ek dusre ka har mushkil mein saath diya.",
+      "Yuddh mein Krishna sarathi aur Arjun yoddha bane.",
+      "Unki dosti vishwas ka udaharan hai."
+    ],
+    "answer": "Krishna-Arjun ki dosti vishwas aur saath par tiki thi.",
+    "sensitivity": "Respectful; focus on friendship and trust."
+  },
+  {
+    "id": "K052",
+    "hook_roman": "Krishna ne Dwarka nagri kyun basayi?",
+    "hook_en": "Why did Krishna build Dwarka?",
+    "title": "Dwarka Nagri",
+    "tradition": "Krishna lila",
+    "beats": [
+      "Jarasandh baar-baar Mathura par hamla karta tha.",
+      "Krishna ne logon ki suraksha ke liye nayi nagri basayi.",
+      "Samundar kinare Dwarka nagri bani.",
+      "Wahan log surakshit rehne lage."
+    ],
+    "answer": "Krishna ne logon ki suraksha ke liye Dwarka basayi.",
+    "sensitivity": "Respectful; focus on protecting people through wisdom."
+  },
+  {
+    "id": "K053",
+    "hook_roman": "Krishna ne Indra ki puja kyun rukwayi?",
+    "hook_en": "Why did Krishna stop Indra's worship?",
+    "title": "Indra Ka Ghamand",
+    "tradition": "Krishna lila",
+    "beats": [
+      "Braj ke log Indra ki puja karte the.",
+      "Krishna ne Govardhan aur prakriti ki puja ka sujhav diya.",
+      "Indra ko ghamand aaya aur unhone baarish bheji.",
+      "Krishna ne sabko bachaya aur Indra ka ghamand toota."
+    ],
+    "answer": "Krishna ne prakriti ke prati kritagyata sikhane ke liye Govardhan puja shuru karayi.",
+    "sensitivity": "Respectful; focus on gratitude to nature."
+  },
+  {
+    "id": "K054",
+    "hook_roman": "Krishna aur Balaram khel mein kya karte the?",
+    "hook_en": "What games did Krishna and Balaram play?",
+    "title": "Balaram-Krishna Khel",
+    "tradition": "Krishna lila",
+    "beats": [
+      "Dono bhai Braj mein doston ke saath khelte the.",
+      "Woh bansuri bajate aur pashu charate the.",
+      "Unke khel se poora Braj khush rehta tha.",
+      "Balaram hamesha Krishna ke rakshak bane rahe."
+    ],
+    "answer": "Krishna-Balaram Braj mein khelte aur sabko khush rakhte the.",
+    "sensitivity": "Respectful and joyful; focus on brotherhood."
+  },
+  {
+    "id": "K055",
+    "hook_roman": "Krishna ne Panchajanya shankh kyun bajaya?",
+    "hook_en": "Why did Krishna blow the Panchajanya conch?",
+    "title": "Panchajanya Shankh",
+    "tradition": "Krishna lila",
+    "beats": [
+      "Kurukshetra mein yuddh shuru hone wala tha.",
+      "Krishna ne Panchajanya shankh bajaya.",
+      "Shankhnaad se Pandav sena mein utsah bhar gaya.",
+      "Yeh dharm ke paksh ki ghoshna thi."
+    ],
+    "answer": "Krishna ne yuddh ke aarambh mein utsah ke liye shankh bajaya.",
+    "sensitivity": "Respectful; focus on courage and dharma."
+  },
+  {
+    "id": "K056",
+    "hook_roman": "Shiv ne vish kyun piya?",
+    "hook_en": "Why did Shiva drink the poison?",
+    "title": "Neelkanth",
+    "tradition": "Shiv katha",
+    "beats": [
+      "Samudra manthan se bhayankar vish nikla.",
+      "Vish se sab jeevon ko khatra tha.",
+      "Shiv ne vish peekar use gale mein rok liya.",
+      "Unka gala neela ho gaya aur woh Neelkanth kahlaye."
+    ],
+    "answer": "Shiv ne sansaar ko bachane ke liye vish piya aur gale mein rok liya.",
+    "sensitivity": "Respectful; focus on sacrifice for the world."
+  },
+  {
+    "id": "K057",
+    "hook_roman": "Shiv ki jata mein Ganga kyun hain?",
+    "hook_en": "Why does Ganga flow in Shiva's hair?",
+    "title": "Ganga Avtaran",
+    "tradition": "Shiv katha",
+    "beats": [
+      "Bhagirath ne Ganga ko dharti par laane ki tapasya ki.",
+      "Ganga ka veg dharti ke liye bahut tez tha.",
+      "Shiv ne Ganga ko apni jataon mein roka.",
+      "Phir Ganga shaanti se dharti par behne lagi."
+    ],
+    "answer": "Shiv ne Ganga ke veg ko jataon mein rokkar dharti ko bachaya.",
+    "sensitivity": "Respectful; focus on patience and protecting the earth."
+  },
+  {
+    "id": "K058",
+    "hook_roman": "Parvati ne Ganesh ko kaise banaya?",
+    "hook_en": "How did Parvati create Ganesh?",
+    "title": "Ganesh Janm",
+    "tradition": "Shiv katha",
+    "beats": [
+      "Parvati ne apne shareer ke ubtan se ek balak banaya.",
+      "Unhone use dwar ki raksha ka kaam diya.",
+      "Shiv ne baad mein use haathi ka mukh aur pratham pujya ka vardaan diya.",
+      "Ganesh sabke priya Vighnaharta bane."
+    ],
+    "answer": "Parvati ne Ganesh ko banaya aur Shiv ne unhe pratham pujya ka vardaan diya.",
+    "sensitivity": "Handle with great respect; avoid graphic detail, focus on blessing and new beginning."
+  },
+  {
+    "id": "K059",
+    "hook_roman": "Shiv tandav kyun karte hain?",
+    "hook_en": "Why does Shiva perform the Tandav?",
+    "title": "Shiv Tandav",
+    "tradition": "Shiv katha",
+    "beats": [
+      "Tandav Shiv ka shaktishali nritya hai.",
+      "Yeh srishti ke banna aur mitna dono dikhata hai.",
+      "Tandav se burai ka naash aur santulan banta hai.",
+      "Isliye Shiv ko Nataraj bhi kehte hain."
+    ],
+    "answer": "Tandav srishti ke santulan aur burai ke naash ka nritya hai.",
+    "sensitivity": "Respectful; focus on cosmic balance."
+  },
+  {
+    "id": "K060",
+    "hook_roman": "Shiv ne Kamdev ko kyun roka?",
+    "hook_en": "Why did Shiva stop Kamdev?",
+    "title": "Kamdev Katha",
+    "tradition": "Shiv katha",
+    "beats": [
+      "Shiv gehri tapasya mein the.",
+      "Kamdev ne unki tapasya bhang karne ki koshish ki.",
+      "Shiv ne vairagya se Kamdev ko roka.",
+      "Baad mein Shiv-Parvati vivah se Kartikeya ka janm hua."
+    ],
+    "answer": "Shiv ne tapasya aur vairagya ke liye Kamdev ko roka.",
+    "sensitivity": "Respectful; no graphic detail, focus on self-control."
+  },
+  {
+    "id": "K061",
+    "hook_roman": "Kartikeya devtaon ke senapati kyun bane?",
+    "hook_en": "Why did Kartikeya become commander of the gods?",
+    "title": "Kartikeya Senapati",
+    "tradition": "Shiv katha",
+    "beats": [
+      "Tarakasur se devta pareshan the.",
+      "Shiv-Parvati ke putra Kartikeya ka janm hua.",
+      "Devtaon ne unhe apna senapati banaya.",
+      "Kartikeya ne Tarakasur ko haraya."
+    ],
+    "answer": "Kartikeya apni shakti ke kaaran devtaon ke senapati bane.",
+    "sensitivity": "Respectful; no graphic detail, focus on courage."
+  },
+  {
+    "id": "K062",
+    "hook_roman": "Shiv-Parvati ka vivah kaise hua?",
+    "hook_en": "How did Shiva and Parvati marry?",
+    "title": "Shiv Vivah",
+    "tradition": "Shiv katha",
+    "beats": [
+      "Parvati ne Shiv ko paane ke liye kathor tapasya ki.",
+      "Shiv unki bhakti se prasann hue.",
+      "Devtaon ki upasthiti mein vivah hua.",
+      "Shiv-Parvati ka vivah prem aur tapasya ka sangam hai."
+    ],
+    "answer": "Parvati ki tapasya se prasann hokar Shiv ne unse vivah kiya.",
+    "sensitivity": "Respectful and celebratory; focus on devotion and love."
+  },
+  {
+    "id": "K063",
+    "hook_roman": "Shiv ne Tripura ka naash kaise kiya?",
+    "hook_en": "How did Shiva destroy Tripura?",
+    "title": "Tripura Katha",
+    "tradition": "Shiv katha",
+    "beats": [
+      "Teen asur nagar Tripura se devta pareshan the.",
+      "Devtaon ne Shiv se madad maangi.",
+      "Shiv ne ek baan se Tripura ka naash kiya.",
+      "Devtaon ko shanti mili."
+    ],
+    "answer": "Shiv ne devtaon ki raksha ke liye Tripura ka naash kiya.",
+    "sensitivity": "Respectful; no graphic detail, focus on protecting the good."
+  },
+  {
+    "id": "K064",
+    "hook_roman": "Shiv ne Markandeya ko mrityu se kaise bachaya?",
+    "hook_en": "How did Shiva save Markandeya from death?",
+    "title": "Markandeya Katha",
+    "tradition": "Shiv katha",
+    "beats": [
+      "Markandeya ki umar kam thi aur Yam unhe lene aaye.",
+      "Balak Shivling se lipat gaya.",
+      "Shiv prakat hue aur Yam ko roka.",
+      "Markandeya ko lambi umar ka vardaan mila."
+    ],
+    "answer": "Markandeya ki bhakti par Shiv ne unhe mrityu se bachaya.",
+    "sensitivity": "Respectful; focus on devotion and protection."
+  },
+  {
+    "id": "K065",
+    "hook_roman": "Shiv ko bael patra kyun priya hai?",
+    "hook_en": "Why is the bel leaf dear to Shiva?",
+    "title": "Bael Patra",
+    "tradition": "Shiv katha",
+    "beats": [
+      "Bael patra ke teen patte Shiv ke teen netron ka prateek maane jaate hain.",
+      "Bhakti se chadhaya bael patra Shiv ko prasann karta hai.",
+      "Katha hai ki ek shikari ne anjaane mein bael patra giraye aur use punya mila.",
+      "Tab se bael patra Shiv puja ka hissa hai."
+    ],
+    "answer": "Bael patra bhakti aur teen netron ke prateek ke kaaran priya hai.",
+    "sensitivity": "Folk telling; label as folk telling, respectful."
+  },
+  {
+    "id": "K066",
+    "hook_roman": "Shiv ne Chand ko jata mein kyun rakha?",
+    "hook_en": "Why does Shiva wear the moon in his hair?",
+    "title": "Chandradhar",
+    "tradition": "Shiv katha",
+    "beats": [
+      "Chandra dev ko kshay ka shrap mila tha.",
+      "Woh Shiv ki sharan aaye.",
+      "Shiv ne unhe apni jata mein sthan diya.",
+      "Chand ki kalaein ghatti-badhti rehti hain."
+    ],
+    "answer": "Shiv ne sharan aaye Chandra ko jata mein sthan dekar bachaya.",
+    "sensitivity": "Respectful; focus on refuge and compassion."
+  },
+  {
+    "id": "K067",
+    "hook_roman": "Bhasmasur ko Shiv ne kaise haraya?",
+    "hook_en": "How did Shiva defeat Bhasmasur?",
+    "title": "Bhasmasur Katha",
+    "tradition": "Shiv katha",
+    "beats": [
+      "Bhasmasur ko var mila ki jiske sir par haath rakhe woh bhasm ho jaye.",
+      "Woh Shiv ke peeche pad gaya.",
+      "Vishnu ne mohini roop mein use nachne ko kaha.",
+      "Nachte-nachte Bhasmasur ne apne sir par haath rakh liya."
+    ],
+    "answer": "Bhasmasur apne hi var ka shikar ho gaya.",
+    "sensitivity": "Folk telling; label as folk telling, focus on cleverness over force."
+  },
+  {
+    "id": "K068",
+    "hook_roman": "Ravan Shiv bhakt kaise bana?",
+    "hook_en": "How did Ravan become Shiva's devotee?",
+    "title": "Ravan Shiv Bhakti",
+    "tradition": "Shiv katha",
+    "beats": [
+      "Ravan ne Shiv ko prasann karne ke liye tapasya ki.",
+      "Woh Kailash uthane ki koshish mein dab gaya.",
+      "Usne Shiv stuti gaayi aur Shiv prasann hue.",
+      "Shiv ne use vardaan diye par ahankar uska patan bana."
+    ],
+    "answer": "Ravan tapasya se Shiv bhakt bana, par ahankar ne use gira diya.",
+    "sensitivity": "Respectful; focus on devotion and the danger of pride."
+  },
+  {
+    "id": "K069",
+    "hook_roman": "Nandi Shiv ke vahan kyun hain?",
+    "hook_en": "Why is Nandi Shiva's vehicle?",
+    "title": "Nandi Katha",
+    "tradition": "Shiv katha",
+    "beats": [
+      "Nandi Shiv ke sabse priya bhakt the.",
+      "Unhone Shiv ki seva mein jeevan lagaya.",
+      "Shiv ne unhe apna vahan aur dwarpal banaya.",
+      "Har Shiv mandir mein Nandi Shiv ki or dekhte milte hain."
+    ],
+    "answer": "Nandi apni bhakti aur seva ke kaaran Shiv ke vahan bane.",
+    "sensitivity": "Respectful; focus on devotion and service."
+  },
+  {
+    "id": "K070",
+    "hook_roman": "Shiv Kailash par kyun rehte hain?",
+    "hook_en": "Why does Shiva live on Mount Kailash?",
+    "title": "Kailash Dham",
+    "tradition": "Shiv katha",
+    "beats": [
+      "Shiv ko ekant aur shaanti priya hai.",
+      "Kailash parvat unka dhyaan sthan hai.",
+      "Wahan woh Parvati aur parivar ke saath rehte hain.",
+      "Kailash bhakton ke liye pavitra dham hai."
+    ],
+    "answer": "Shiv ekant aur dhyaan ke liye Kailash par rehte hain.",
+    "sensitivity": "Respectful; focus on peace and meditation."
+  },
+  {
+    "id": "K071",
+    "hook_roman": "Tenali Raman ne raja ko kaise hasaya?",
+    "hook_en": "How did Tenali Raman make the king laugh?",
+    "title": "Tenali Raman",
+    "tradition": "folk tale",
+    "beats": [
+      "Raja Krishnadevaraya ke darbar mein Tenali Raman the.",
+      "Ek din raja udaas the aur koi unhe hasa nahi pa raha tha.",
+      "Tenali ne chaturai bhara jawab diya.",
+      "Poora darbar has pada aur raja prasann hue."
+    ],
+    "answer": "Tenali Raman ne apni buddhi aur haasya se raja ko hasaya.",
+    "sensitivity": "Folk tale; focus on wit and humour."
+  },
+  {
+    "id": "K072",
+    "hook_roman": "Birbal ne khichdi kaise pakayi?",
+    "hook_en": "How did Birbal cook the khichdi?",
+    "title": "Birbal Ki Khichdi",
+    "tradition": "folk tale",
+    "beats": [
+      "Akbar ne kaha, jo thande paani mein khada rahe use inaam milega.",
+      "Ek aadmi ne door ke diye ki garmi se khichdi pakane ki baat kahi.",
+      "Birbal ne unche ped par handi latkakar khichdi pakane ka natak kiya.",
+      "Akbar ko samajh aaya ki door ke diye se khichdi nahi pakti."
+    ],
+    "answer": "Birbal ne unchi handi se dikhaya ki door ki garmi se khichdi nahi pakti.",
+    "sensitivity": "Folk tale; focus on clever reasoning."
+  },
+  {
+    "id": "K073",
+    "hook_roman": "Birbal ne samundar ka paani kaise naapa?",
+    "hook_en": "How did Birbal measure the sea's water?",
+    "title": "Birbal Ka Jawab",
+    "tradition": "folk tale",
+    "beats": [
+      "Akbar ne Birbal se samundar ka paani naapne ko kaha.",
+      "Birbal ne kaha, pehle nadiyon ka paani rok dijiye.",
+      "Akbar hairan hue.",
+      "Birbal ne bataya, bina nadiyon ko roke samundar naapna sambhav nahi."
+    ],
+    "answer": "Birbal ne bataya ki nadiyon ka paani roke bina samundar nahi naapa ja sakta.",
+    "sensitivity": "Folk tale; focus on witty logic."
+  },
+  {
+    "id": "K074",
+    "hook_roman": "Khargosh aur kachhua mein kaun jeeta?",
+    "hook_en": "Who won between the rabbit and the tortoise?",
+    "title": "Khargosh Kachhua",
+    "tradition": "folk tale",
+    "beats": [
+      "Khargosh ko apni tez raftaar par ghamand tha.",
+      "Daud mein woh beech mein so gaya.",
+      "Kachhua dheere-dheere chalta raha.",
+      "Kachhua pehle pahuncha aur jeet gaya."
+    ],
+    "answer": "Kachhua lagatar chalne se jeeta, khargosh ghamand mein so gaya.",
+    "sensitivity": "Moral folk tale; focus on consistency over pride."
+  },
+  {
+    "id": "K075",
+    "hook_roman": "Topi wale aur bandaron ki katha kya hai?",
+    "hook_en": "What is the story of the cap seller and monkeys?",
+    "title": "Topi Wala",
+    "tradition": "folk tale",
+    "beats": [
+      "Topi wala ped ke neeche so gaya.",
+      "Bandaron ne uski topiyan pehen li.",
+      "Topi wale ne apni topi zameen par phenki.",
+      "Bandaron ne nakal karke saari topiyan phenk di."
+    ],
+    "answer": "Topi wale ne bandaron ki nakal ki aadat se topiyan wapas paayi.",
+    "sensitivity": "Folk tale; focus on presence of mind."
+  },
+  {
+    "id": "K076",
+    "hook_roman": "Lomdi angoor kyun nahi kha payi?",
+    "hook_en": "Why could the fox not eat the grapes?",
+    "title": "Angoor Khatte Hain",
+    "tradition": "folk tale",
+    "beats": [
+      "Lomdi ko ped par lage angoor dikhe.",
+      "Woh baar-baar koodi par angoor tak nahi pahunchi.",
+      "Thakkar woh boli, angoor khatte hain.",
+      "Jo na mile use bura kehna aasan hota hai."
+    ],
+    "answer": "Lomdi angoor tak nahi pahunchi, isliye unhe khatta kaha.",
+    "sensitivity": "Moral folk tale; focus on honesty about failure."
+  },
+  {
+    "id": "K077",
+    "hook_roman": "Vikram Betaal ko kyun le jaate the?",
+    "hook_en": "Why did Vikram carry Betaal?",
+    "title": "Vikram Betaal",
+    "tradition": "folk tale",
+    "beats": [
+      "Raja Vikram ko Betaal ko ped se laana tha.",
+      "Betaal raaste mein katha sunata aur sawal poochta.",
+      "Vikram sahi jawab deta to Betaal wapas ud jaata.",
+      "Vikram ki buddhi aur dhairya har baar pariksha mein padte."
+    ],
+    "answer": "Vikram Betaal ko laane jaate aur uske sawalon ke jawab dete the.",
+    "sensitivity": "Folk tale; keep tone light, no horror detail."
+  },
+  {
+    "id": "K078",
+    "hook_roman": "Samajhdar kisan ne raja ko kya sikhaya?",
+    "hook_en": "What did the wise farmer teach the king?",
+    "title": "Kisan Ki Seekh",
+    "tradition": "folk tale",
+    "beats": [
+      "Raja ne kisan se sabse badi daulat poochi.",
+      "Kisan ne kaha, santosh sabse badi daulat hai.",
+      "Raja ne use sone ke sikke diye par kisan ne mana kiya.",
+      "Raja ko samajh aaya ki sukh mann mein hota hai."
+    ],
+    "answer": "Kisan ne sikhaya ki santosh hi sabse badi daulat hai.",
+    "sensitivity": "Folk tale; focus on contentment."
+  },
+  {
+    "id": "K079",
+    "hook_roman": "Mor aur kaue mein kaun sundar hai?",
+    "hook_en": "Who is more beautiful, the peacock or the crow?",
+    "title": "Mor Aur Kaua",
+    "tradition": "folk tale",
+    "beats": [
+      "Mor ko apne rang-birange pankhon par ghamand tha.",
+      "Kaua kaala tha par uski awaaz sabko jagati thi.",
+      "Ek din mor ke pankh gir gaye.",
+      "Sabko samajh aaya, sundarta se zyada kaam ki keemat hai."
+    ],
+    "answer": "Sundarta se zyada upyogita aur vyavhaar ki keemat hoti hai.",
+    "sensitivity": "Folk tale; focus on inner worth."
+  },
+  {
+    "id": "K080",
+    "hook_roman": "Sone ke ande wali murgi ki katha kya hai?",
+    "hook_en": "What is the story of the golden-egg hen?",
+    "title": "Sone Ke Ande",
+    "tradition": "folk tale",
+    "beats": [
+      "Ek kisan ko roz sone ka anda milta tha.",
+      "Lalach mein usne murgi ko kaat diya.",
+      "Andar kuch nahi mila.",
+      "Lalach ne uski roz ki daulat bhi khatm kar di."
+    ],
+    "answer": "Lalach ke kaaran kisan ne sone ke ande dene wali murgi kho di.",
+    "sensitivity": "Moral folk tale; no graphic detail, focus on greed's cost."
+  },
+  {
+    "id": "K081",
+    "hook_roman": "Lalchi kutta haddi kyun kho baitha?",
+    "hook_en": "Why did the greedy dog lose his bone?",
+    "title": "Lalchi Kutta",
+    "tradition": "folk tale",
+    "beats": [
+      "Kutta munh mein haddi lekar nadi paar kar raha tha.",
+      "Paani mein use apni parchaai dikhi.",
+      "Usne doosri haddi ke lalach mein munh khola.",
+      "Usaki haddi paani mein gir gayi."
+    ],
+    "answer": "Lalach mein kutte ne apni haddi bhi kho di.",
+    "sensitivity": "Moral folk tale; focus on contentment."
+  },
+  {
+    "id": "K082",
+    "hook_roman": "Chidiya aur haathi dost kaise bane?",
+    "hook_en": "How did the bird and elephant become friends?",
+    "title": "Chidiya Haathi Dosti",
+    "tradition": "folk tale",
+    "beats": [
+      "Chhoti chidiya haathi ke kaan par baithti thi.",
+      "Haathi use suraksha deta tha.",
+      "Ek din chidiya ne shikari ko dekhkar haathi ko chetaya.",
+      "Dono ki dosti aur gehri ho gayi."
+    ],
+    "answer": "Chidiya aur haathi ek dusre ki madad se dost bane.",
+    "sensitivity": "Folk tale; focus on friendship across differences."
+  },
+  {
+    "id": "K083",
+    "hook_roman": "Ashok ne yuddh kyun chhod diya?",
+    "hook_en": "Why did Ashoka give up war?",
+    "title": "Ashok Ka Badlav",
+    "tradition": "history",
+    "beats": [
+      "Kalinga yuddh ke baad Ashok ne yuddh ka dukh dekha.",
+      "Unhone hinsa chhodkar shanti ka raasta chuna.",
+      "Unhone dharm aur daya ka prachar kiya.",
+      "Ashok itihaas mein shanti ke raja bane."
+    ],
+    "answer": "Kalinga ke dukh ke baad Ashok ne hinsa chhodkar shanti apnayi.",
+    "sensitivity": "History; no graphic war detail, focus on transformation."
+  },
+  {
+    "id": "K084",
+    "hook_roman": "Chanakya ne Chandragupta ko raja kaise banaya?",
+    "hook_en": "How did Chanakya make Chandragupta king?",
+    "title": "Chanakya Neeti",
+    "tradition": "history",
+    "beats": [
+      "Chanakya ne ek pratibhashali balak Chandragupta ko chuna.",
+      "Unhone use shiksha aur yuddh kala sikhayi.",
+      "Dono ne milkar Nand vansh ko haraya.",
+      "Chandragupta Maurya samrajya ke raja bane."
+    ],
+    "answer": "Chanakya ne shiksha aur neeti se Chandragupta ko raja banaya.",
+    "sensitivity": "History; focus on mentorship and strategy."
+  },
+  {
+    "id": "K085",
+    "hook_roman": "Rani Lakshmibai Jhansi ke liye kyun ladi?",
+    "hook_en": "Why did Rani Lakshmibai fight for Jhansi?",
+    "title": "Rani Lakshmibai",
+    "tradition": "history",
+    "beats": [
+      "Angrezon ne Jhansi ko hadapne ki koshish ki.",
+      "Rani ne apni praja aur rajya ki raksha ka sankalp liya.",
+      "Woh veerta se ladi aur logon ko prerit kiya.",
+      "Unka naam sahas ka prateek bana."
+    ],
+    "answer": "Rani Lakshmibai ne Jhansi aur apni praja ki raksha ke liye sangharsh kiya.",
+    "sensitivity": "History; respectful, no graphic detail, focus on courage."
+  },
+  {
+    "id": "K086",
+    "hook_roman": "Shivaji ne kile kyun banaye?",
+    "hook_en": "Why did Shivaji build forts?",
+    "title": "Shivaji Ke Kile",
+    "tradition": "history",
+    "beats": [
+      "Shivaji ne Swarajya ke liye pahadi kilon ko mahatva diya.",
+      "Kile suraksha aur prashasan ke kendra the.",
+      "Unhone kai kile jeete aur banaye.",
+      "Kilon se unka rajya majboot hua."
+    ],
+    "answer": "Shivaji ne suraksha aur Swarajya ke liye kile banaye.",
+    "sensitivity": "History; focus on strategy and self-rule."
+  },
+  {
+    "id": "K087",
+    "hook_roman": "Akbar ke navratna kaun the?",
+    "hook_en": "Who were Akbar's Navratnas?",
+    "title": "Akbar Navratna",
+    "tradition": "history",
+    "beats": [
+      "Akbar ke darbar mein nau ratna maane jaate the.",
+      "Birbal, Tansen aur Abul Fazl unmein prasiddh the.",
+      "Har ratna apne kshetra ka maahir tha.",
+      "Darbar kala aur gyaan ka kendra bana."
+    ],
+    "answer": "Navratna Akbar ke darbar ke nau prasiddh vidwan aur kalakar the.",
+    "sensitivity": "History; focus on art and learning."
+  },
+  {
+    "id": "K088",
+    "hook_roman": "Buddha ne mahal kyun chhoda?",
+    "hook_en": "Why did Buddha leave the palace?",
+    "title": "Buddha Ka Tyag",
+    "tradition": "history",
+    "beats": [
+      "Siddharth ne budhape, bimari aur mrityu ka dukh dekha.",
+      "Unhone dukh ka kaaran khojne ka sankalp liya.",
+      "Woh mahal chhodkar gyaan ki khoj mein nikle.",
+      "Unhe bodhi mili aur woh Buddha bane."
+    ],
+    "answer": "Buddha ne dukh ka kaaran khojne ke liye mahal chhoda.",
+    "sensitivity": "Respectful; focus on compassion and seeking truth."
+  },
+  {
+    "id": "K089",
+    "hook_roman": "Mahavir ne ahimsa kyun sikhayi?",
+    "hook_en": "Why did Mahavir teach non-violence?",
+    "title": "Mahavir Ahimsa",
+    "tradition": "history",
+    "beats": [
+      "Mahavir ne sab jeevon mein jeevan dekha.",
+      "Unhone kisi ko dukh na dene ka updesh diya.",
+      "Ahimsa unke jeevan ka mool mantra bana.",
+      "Unke updesh aaj bhi shanti ka raasta dikhate hain."
+    ],
+    "answer": "Mahavir ne sab jeevon ke prati daya ke liye ahimsa sikhayi.",
+    "sensitivity": "Respectful; focus on compassion."
+  },
+  {
+    "id": "K090",
+    "hook_roman": "Kabir ne sach kyun bola?",
+    "hook_en": "Why did Kabir speak the truth?",
+    "title": "Kabir Ke Dohe",
+    "tradition": "history",
+    "beats": [
+      "Kabir julaha the aur sach bolne se darte nahi the.",
+      "Unhone jaat-paat aur dikhave par sawal uthaye.",
+      "Unke dohe aam logon ki bhasha mein the.",
+      "Kabir ke dohe aaj bhi sach ka raasta dikhate hain."
+    ],
+    "answer": "Kabir ne samaj ki buraiyon par sach bolne ka sahas kiya.",
+    "sensitivity": "Respectful; focus on truth and equality."
+  },
+  {
+    "id": "K091",
+    "hook_roman": "Guru Nanak ne langar kyun shuru kiya?",
+    "hook_en": "Why did Guru Nanak start langar?",
+    "title": "Langar Seva",
+    "tradition": "history",
+    "beats": [
+      "Guru Nanak ne sabko barabar maana.",
+      "Unhone sabke saath baithkar khaana khane ki parampara shuru ki.",
+      "Langar mein ameer-gareeb sab ek saath khate hain.",
+      "Yeh seva aur barabari ka prateek hai."
+    ],
+    "answer": "Guru Nanak ne barabari aur seva ke liye langar shuru kiya.",
+    "sensitivity": "Respectful; focus on equality and service."
+  },
+  {
+    "id": "K092",
+    "hook_roman": "Sach bolne wala balak kaun tha?",
+    "hook_en": "Who was the truthful child?",
+    "title": "Sach Ka Balak",
+    "tradition": "moral story",
+    "beats": [
+      "Ek balak se galti se gamle toot gaya.",
+      "Usne jhooth bolne ke bajaye sach bata diya.",
+      "Pita ne uski imaandari ki sarahna ki.",
+      "Sach bolne se bharosa banta hai."
+    ],
+    "answer": "Balak ne sach bolkar bharosa jeeta.",
+    "sensitivity": "Moral story; focus on honesty."
+  },
+  {
+    "id": "K093",
+    "hook_roman": "Cheenti aur tiddi mein kaun samajhdar tha?",
+    "hook_en": "Who was wiser, the ant or the grasshopper?",
+    "title": "Cheenti Tiddi",
+    "tradition": "moral story",
+    "beats": [
+      "Cheenti garmi mein khana jama karti thi.",
+      "Tiddi khel-kood mein samay bitata tha.",
+      "Sardi aayi to tiddi bhooka raha.",
+      "Cheenti ne mehnat ka phal paaya."
+    ],
+    "answer": "Cheenti samajhdar thi kyunki usne samay par mehnat ki.",
+    "sensitivity": "Moral story; focus on preparation."
+  },
+  {
+    "id": "K094",
+    "hook_roman": "Do dost aur bhalu ki katha kya hai?",
+    "hook_en": "What is the story of two friends and a bear?",
+    "title": "Do Dost Bhalu",
+    "tradition": "moral story",
+    "beats": [
+      "Do dost jungle se ja rahe the.",
+      "Bhalu aaya to ek dost ped par chadh gaya.",
+      "Doosra saans rokkar let gaya aur bhalu chala gaya.",
+      "Mushkil mein saath chhodne wala saccha dost nahi hota."
+    ],
+    "answer": "Saccha dost mushkil mein saath nahi chhodta.",
+    "sensitivity": "Moral story; no graphic detail, focus on loyalty."
+  },
+  {
+    "id": "K095",
+    "hook_roman": "Pyaasa kaua paani kaise piya?",
+    "hook_en": "How did the thirsty crow drink water?",
+    "title": "Pyaasa Kaua",
+    "tradition": "moral story",
+    "beats": [
+      "Pyaase kaue ko ghade mein thoda paani mila.",
+      "Usne ek-ek kankar ghade mein daala.",
+      "Paani upar aa gaya.",
+      "Kaue ne paani peekar pyaas bujhayi."
+    ],
+    "answer": "Kaue ne kankar daalkar paani upar laakar piya.",
+    "sensitivity": "Moral story; focus on clever effort."
+  },
+  {
+    "id": "K096",
+    "hook_roman": "Sone ke sparsh wala raja kaun tha?",
+    "hook_en": "Who was the king with the golden touch?",
+    "title": "Sone Ka Sparsh",
+    "tradition": "moral story",
+    "beats": [
+      "Ek raja ne vardaan maanga ki jo chhue woh sona ban jaye.",
+      "Uska khana bhi sona ban gaya.",
+      "Woh bhooka rehne laga.",
+      "Usne vardaan wapas lene ki prarthana ki."
+    ],
+    "answer": "Lalach ka vardaan raja ke liye shrap ban gaya.",
+    "sensitivity": "Moral story; focus on greed's cost."
+  },
+  {
+    "id": "K097",
+    "hook_roman": "Budha aadmi ped kyun lagata tha?",
+    "hook_en": "Why did the old man plant trees?",
+    "title": "Ped Lagane Wala",
+    "tradition": "moral story",
+    "beats": [
+      "Ek budha aadmi roz ped lagata tha.",
+      "Logon ne poocha, aapko phal kab milega.",
+      "Usne kaha, yeh ped aane wali peedhi ke liye hain.",
+      "Uska kaam niswarth seva ka udaharan bana."
+    ],
+    "answer": "Budha aadmi aane wali peedhi ke liye ped lagata tha.",
+    "sensitivity": "Moral story; focus on selfless service."
+  },
+  {
+    "id": "K098",
+    "hook_roman": "Chhota diya andhere mein kya karta hai?",
+    "hook_en": "What does a small lamp do in darkness?",
+    "title": "Chhota Diya",
+    "tradition": "moral story",
+    "beats": [
+      "Ek chhota diya andheri raat mein jalta tha.",
+      "Log uski roshni se raasta paate the.",
+      "Diya chhota tha par kaam bada tha.",
+      "Chhoti koshish bhi andhera door karti hai."
+    ],
+    "answer": "Chhota diya apni roshni se andhera door karta hai.",
+    "sensitivity": "Moral story; focus on small efforts."
+  },
+  {
+    "id": "K099",
+    "hook_roman": "Kuan ke mendak ne samundar kyun nahi dekha?",
+    "hook_en": "Why had the well frog not seen the sea?",
+    "title": "Kuan Ka Mendak",
+    "tradition": "moral story",
+    "beats": [
+      "Mendak kuan ko hi duniya samajhta tha.",
+      "Samundar se aaya mendak use badi duniya batata tha.",
+      "Kuan ka mendak maan nahi raha tha.",
+      "Chhoti soch badi duniya ko nahi samajh sakti."
+    ],
+    "answer": "Kuan ka mendak apni chhoti duniya se bahar nahi gaya tha.",
+    "sensitivity": "Moral story; focus on open-mindedness."
+  },
+  {
+    "id": "K100",
+    "hook_roman": "Haathi aur cheenti mein kaun jeeta?",
+    "hook_en": "Who won between the elephant and the ant?",
+    "title": "Haathi Cheenti",
+    "tradition": "moral story",
+    "beats": [
+      "Haathi ko apni taakat par ghamand tha.",
+      "Cheenti uske kaan mein ghus gayi.",
+      "Haathi pareshan hokar haar maan gaya.",
+      "Buddhi taakat se badi hoti hai."
+    ],
+    "answer": "Cheenti ne buddhi se ghamandi haathi ko haraya.",
+    "sensitivity": "Moral story; focus on wit over strength."
+  }
+]

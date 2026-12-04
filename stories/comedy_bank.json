@@ -1,0 +1,722 @@
+[
+  {
+    "id": "C001",
+    "hook": "POV: rent day and everyone becomes a philosopher",
+    "context": "daily-life",
+    "beats": [
+      "Rent due date appears on the phone.",
+      "Both roommates suddenly discuss life's meaning.",
+      "One offers chai instead of money.",
+      "They split it and survive another month."
+    ],
+    "payoff": "Rent paid, philosophy postponed to next month."
+  },
+  {
+    "id": "C002",
+    "hook": "POV: the maid is on leave for one day, allegedly",
+    "context": "daily-life",
+    "beats": [
+      "Maid sends a leave message at 8 AM.",
+      "Sink is full, laundry is a mountain.",
+      "Roommates divide chores like a peace treaty.",
+      "House looks clean-ish by evening."
+    ],
+    "payoff": "One day of chores, full respect earned."
+  },
+  {
+    "id": "C003",
+    "hook": "POV: mom calls during a meeting, camera on",
+    "context": "daily-life",
+    "beats": [
+      "Meeting is serious, boss is presenting.",
+      "Mom calls, then calls again.",
+      "You whisper, meeting hai, and she says khana khaya?",
+      "Whole team hears and smiles."
+    ],
+    "payoff": "Mom wins every meeting, always."
+  },
+  {
+    "id": "C004",
+    "hook": "POV: your roommate says just taste this experiment",
+    "context": "daily-life",
+    "beats": [
+      "Roommate enters with a mystery dish.",
+      "You take one brave bite.",
+      "Face does three expressions in one second.",
+      "You order biryani for both, safely."
+    ],
+    "payoff": "Experiment closed, biryani saved the day."
+  },
+  {
+    "id": "C005",
+    "hook": "POV: 11:59 PM and the assignment remembers you",
+    "context": "daily-life",
+    "beats": [
+      "You are chilling, all chill.",
+      "Reminder pops: deadline tonight.",
+      "Typing speed becomes superhuman.",
+      "Submitted at 11:59, legend status."
+    ],
+    "payoff": "Submitted on time, barely, as always."
+  },
+  {
+    "id": "C006",
+    "hook": "POV: WiFi dies during the final over",
+    "context": "daily-life",
+    "beats": [
+      "Match is at the last over, tension full.",
+      "WiFi router blinks red.",
+      "Everyone stares at the router like it owes money.",
+      "It returns for the last ball celebration."
+    ],
+    "payoff": "WiFi returned, friendship survived."
+  },
+  {
+    "id": "C007",
+    "hook": "POV: Monday, 9 AM. The laptop opens itself",
+    "context": "POV office",
+    "beats": [
+      "Alarm rings, Monday has arrived.",
+      "Laptop opens to 47 unread emails.",
+      "One spreadsheet has four thousand rows.",
+      "Chai break saves the morning."
+    ],
+    "payoff": "Monday survived, same time tomorrow."
+  },
+  {
+    "id": "C008",
+    "hook": "POV: this meeting could have been an email",
+    "context": "POV office",
+    "beats": [
+      "Meeting starts with let us quickly align.",
+      "Forty minutes later, still aligning.",
+      "Someone shares screen, wrong tab opens.",
+      "Conclusion: one more meeting tomorrow."
+    ],
+    "payoff": "Meeting done, email would have been faster."
+  },
+  {
+    "id": "C009",
+    "hook": "POV: appraisal season and everyone is nice",
+    "context": "POV office",
+    "beats": [
+      "Manager smiles extra sweetly today.",
+      "You recall every small win since January.",
+      "Feedback starts with overall good.",
+      "You leave with hope and a to-do list."
+    ],
+    "payoff": "Appraisal survived, hope renewed."
+  },
+  {
+    "id": "C010",
+    "hook": "POV: WFH vs office, the eternal war",
+    "context": "POV office",
+    "beats": [
+      "WFH day: bed is five steps away.",
+      "Office day: traffic is fifty minutes.",
+      "Both sides argue in the group chat.",
+      "Friday WFH wins the vote."
+    ],
+    "payoff": "WFH wins, traffic loses."
+  },
+  {
+    "id": "C011",
+    "hook": "POV: the spreadsheet breaks at 6 PM",
+    "context": "POV office",
+    "beats": [
+      "Report is ready, day almost done.",
+      "One formula returns an error.",
+      "You trace it like a detective.",
+      "Fixed at 6:40, chai tastes like victory."
+    ],
+    "payoff": "Formula fixed, hero moment unlocked."
+  },
+  {
+    "id": "C012",
+    "hook": "POV: standup where everyone says no blockers",
+    "context": "POV office",
+    "beats": [
+      "Standup begins, cameras on.",
+      "Everyone says, no blockers.",
+      "One person has five blockers, silently.",
+      "Team solves it together in ten minutes."
+    ],
+    "payoff": "No blockers, except all the blockers."
+  },
+  {
+    "id": "C013",
+    "hook": "Will AI take your job? Asking for a cat",
+    "context": "podcast",
+    "beats": [
+      "Host asks, will AI take your job?",
+      "Cat host panics about his job.",
+      "Robot co-host says AI cannot do drama.",
+      "Both agree, drama is safe."
+    ],
+    "payoff": "AI can code, but drama is ours."
+  },
+  {
+    "id": "C014",
+    "hook": "Hot take: Monday is Sunday's villain arc",
+    "context": "podcast",
+    "beats": [
+      "Host drops the hot take.",
+      "Co-host demands evidence.",
+      "Evidence: every Monday ever.",
+      "Audience votes, Monday guilty."
+    ],
+    "payoff": "Monday convicted by unanimous vote."
+  },
+  {
+    "id": "C015",
+    "hook": "Ranking every meeting by chai quality",
+    "context": "podcast",
+    "beats": [
+      "Hosts rank meetings one to five.",
+      "Standup gets two stars, no chai.",
+      "Client call gets four, snacks present.",
+      "Brainstorm wins with cutting chai."
+    ],
+    "payoff": "Chai quality decides meeting quality."
+  },
+  {
+    "id": "C016",
+    "hook": "Is remote work making us lazy or smart?",
+    "context": "podcast",
+    "beats": [
+      "Host says lazy, co-host says smart.",
+      "Both bring examples, both are right.",
+      "Cat host naps mid-debate.",
+      "Verdict: smart, with naps."
+    ],
+    "payoff": "Remote work: smart, nap-approved."
+  },
+  {
+    "id": "C017",
+    "hook": "Cats vs dogs: the final debate",
+    "context": "podcast",
+    "beats": [
+      "Cat host opens with confidence.",
+      "Robot reads dog fan comments.",
+      "Cat host offers one slow blink.",
+      "Debate ends, cat wins by blink."
+    ],
+    "payoff": "Slow blink wins every debate."
+  },
+  {
+    "id": "C018",
+    "hook": "Should pineapple go on pizza? Court is in session",
+    "context": "podcast",
+    "beats": [
+      "Hosts present evidence for and against.",
+      "Pizza arrives for live testing.",
+      "Both take a bite, silence.",
+      "Verdict postponed, pizza finished."
+    ],
+    "payoff": "Court adjourned, pizza eaten."
+  },
+  {
+    "id": "C019",
+    "hook": "Myth: restarting WiFi fixes everything",
+    "context": "myth-vs-reality",
+    "beats": [
+      "Myth card appears with confidence.",
+      "Reality: we restart and pray.",
+      "Myth two: five bars means fast.",
+      "Reality: buffering has other plans."
+    ],
+    "payoff": "Reality wins, router restarts again."
+  },
+  {
+    "id": "C020",
+    "hook": "Myth: cats sleep all day",
+    "context": "myth-vs-reality",
+    "beats": [
+      "Myth: cats sleep sixteen hours.",
+      "Reality: cat runs the house schedule.",
+      "Myth: cat ignores you.",
+      "Reality: cat ignores you strategically."
+    ],
+    "payoff": "Cats do not sleep, they supervise."
+  },
+  {
+    "id": "C021",
+    "hook": "Myth: expensive chai tastes better",
+    "context": "myth-vs-reality",
+    "beats": [
+      "Myth: fancy cafe chai is best.",
+      "Reality: roadside cutting chai wins.",
+      "Myth: price means taste.",
+      "Reality: kulhad means taste."
+    ],
+    "payoff": "Cutting chai remains undefeated."
+  },
+  {
+    "id": "C022",
+    "hook": "Myth: Monday motivation lasts all week",
+    "context": "myth-vs-reality",
+    "beats": [
+      "Myth: Monday plan survives Friday.",
+      "Reality: Tuesday edits the plan.",
+      "Myth: gym daily from tomorrow.",
+      "Reality: tomorrow is a moving target."
+    ],
+    "payoff": "Motivation expires, chai refills it."
+  },
+  {
+    "id": "C023",
+    "hook": "Myth: AI writes perfect code first try",
+    "context": "myth-vs-reality",
+    "beats": [
+      "Myth: one prompt, perfect app.",
+      "Reality: one prompt, forty errors.",
+      "Myth: AI never sleeps.",
+      "Reality: developer never sleeps either."
+    ],
+    "payoff": "Perfect code, after twelve fixes."
+  },
+  {
+    "id": "C024",
+    "hook": "Myth: adulting gets easier with age",
+    "context": "myth-vs-reality",
+    "beats": [
+      "Myth: adults know everything.",
+      "Reality: adults Google everything.",
+      "Myth: bills get smaller.",
+      "Reality: bills get friends."
+    ],
+    "payoff": "Adulting: same confusion, better acting."
+  },
+  {
+    "id": "C025",
+    "hook": "POV: just one more episode",
+    "context": "silent loop",
+    "beats": [
+      "Caption: just one more episode.",
+      "Clock shows 3 AM.",
+      "Eyes half closed, finger on next.",
+      "Caption returns: just one more episode."
+    ],
+    "payoff": "Loop forever, sleep never."
+  },
+  {
+    "id": "C026",
+    "hook": "The snooze button saga, part 9",
+    "context": "silent loop",
+    "beats": [
+      "Alarm rings, hand hits snooze.",
+      "Five more minutes, says the caption.",
+      "Alarm rings again, louder.",
+      "Hand returns to snooze, loop restarts."
+    ],
+    "payoff": "Snooze wins, morning loses."
+  },
+  {
+    "id": "C027",
+    "hook": "One more bite. The plate disagrees",
+    "context": "silent loop",
+    "beats": [
+      "Last bite sits on the plate.",
+      "Fork approaches slowly.",
+      "Plate is empty, surprise.",
+      "Caption: one more bite? Loop."
+    ],
+    "payoff": "Plate empty, hope eternal."
+  },
+  {
+    "id": "C028",
+    "hook": "Gym day one vs gym day never",
+    "context": "silent loop",
+    "beats": [
+      "Gym bag packed with confidence.",
+      "Shoes on, door opens.",
+      "Rain outside, bag down.",
+      "Caption: gym tomorrow. Loop."
+    ],
+    "payoff": "Tomorrow is gym's favourite day."
+  },
+  {
+    "id": "C029",
+    "hook": "The last slice negotiation",
+    "context": "silent loop",
+    "beats": [
+      "One pizza slice remains.",
+      "Two hands reach slowly.",
+      "Eyes negotiate in silence.",
+      "Slice splits, peace restored. Loop."
+    ],
+    "payoff": "Half slice each, friendship saved."
+  },
+  {
+    "id": "C030",
+    "hook": "Chai refill, the eternal loop",
+    "context": "silent loop",
+    "beats": [
+      "Empty cup raised for refill.",
+      "Chai poured, steam rises.",
+      "First sip, happy face.",
+      "Cup empties, raised again. Loop."
+    ],
+    "payoff": "Chai refills, loop continues."
+  },
+  {
+    "id": "C031",
+    "hook": "Diwali rule two: one laddu is never enough",
+    "context": "festival",
+    "beats": [
+      "Diyas are lit, house glows.",
+      "One laddu offered with love.",
+      "Second laddu arrives before asking.",
+      "Rule confirmed: one is never enough."
+    ],
+    "payoff": "Laddu rule proven again this year."
+  },
+  {
+    "id": "C032",
+    "hook": "Holi colours: before, during, permanently",
+    "context": "festival",
+    "beats": [
+      "White kurta, full confidence.",
+      "First colour splash lands.",
+      "Rainbow mode activated.",
+      "One colour stays till next week."
+    ],
+    "payoff": "Holi colour: temporary, memories permanent."
+  },
+  {
+    "id": "C033",
+    "hook": "IPL final: friendship paused for three hours",
+    "context": "festival",
+    "beats": [
+      "Match starts, teams declared.",
+      "Wicket falls, group chat explodes.",
+      "Last over, nobody breathes.",
+      "Match ends, friendship resumes."
+    ],
+    "payoff": "Friendship paused, then restored with snacks."
+  },
+  {
+    "id": "C034",
+    "hook": "Exam week: syllabus vs confidence",
+    "context": "festival",
+    "beats": [
+      "Syllabus list is very long.",
+      "Confidence says, ho jayega.",
+      "One night, full revision mode.",
+      "Exam done, confidence was right-ish."
+    ],
+    "payoff": "Exam survived, confidence upgraded."
+  },
+  {
+    "id": "C035",
+    "hook": "Monsoon: Bengaluru traffic, boat edition",
+    "context": "festival",
+    "beats": [
+      "Rain starts, roads become rivers.",
+      "Auto moves at boat speed.",
+      "Everyone reaches late together.",
+      "Chai at destination tastes better."
+    ],
+    "payoff": "Monsoon traffic: slow, but together."
+  },
+  {
+    "id": "C036",
+    "hook": "New Year resolutions, day two edition",
+    "context": "festival",
+    "beats": [
+      "Resolution list made at midnight.",
+      "Day one: full discipline.",
+      "Day two: one small exception.",
+      "Resolution revised, still counts."
+    ],
+    "payoff": "Resolution alive, slightly edited."
+  },
+  {
+    "id": "C037",
+    "hook": "Midnight. Something moved in the hostel",
+    "context": "horror-comedy",
+    "beats": [
+      "Lights off, hostel is quiet.",
+      "A shadow grows on the wall.",
+      "Torch shakes in small hands.",
+      "Shadow is a kitten, relief laughter."
+    ],
+    "payoff": "Ghost was a kitten, now it lives here."
+  },
+  {
+    "id": "C038",
+    "hook": "The PG owner has a rulebook. Rule 7 makes no sense",
+    "context": "horror-comedy",
+    "beats": [
+      "Rulebook opens with drama.",
+      "Rules one to six are normal.",
+      "Rule seven: no whistling after nine.",
+      "Nobody knows why, everybody follows."
+    ],
+    "payoff": "Rule seven remains a mystery."
+  },
+  {
+    "id": "C039",
+    "hook": "Grandma's recipe book has a page nobody can read",
+    "context": "horror-comedy",
+    "beats": [
+      "Old recipe book opens slowly.",
+      "One page has faded writing.",
+      "Family gathers with a torch.",
+      "Page says: add love, and ghee."
+    ],
+    "payoff": "Secret ingredient was ghee, obviously."
+  },
+  {
+    "id": "C040",
+    "hook": "The last metro passenger was wearing my jacket",
+    "context": "horror-comedy",
+    "beats": [
+      "Empty metro, midnight ride.",
+      "Passenger wears same jacket as you.",
+      "He gets down at your station.",
+      "It is your reflection in the glass."
+    ],
+    "payoff": "Ghost was glass reflection, mystery solved."
+  },
+  {
+    "id": "C041",
+    "hook": "Hostel ghost only appears on Sundays",
+    "context": "horror-comedy",
+    "beats": [
+      "Sunday night, corridor is silent.",
+      "Footsteps echo, nobody there.",
+      "Torch reveals the warden's cat.",
+      "Cat gets Sunday snack tribute."
+    ],
+    "payoff": "Sunday ghost accepts snacks."
+  },
+  {
+    "id": "C042",
+    "hook": "The haunted fridge hums at 3 AM",
+    "context": "horror-comedy",
+    "beats": [
+      "Fridge hums loudly at night.",
+      "Roommates investigate with spoons.",
+      "Fridge door opens by itself.",
+      "Leftover cake inside, investigation ends."
+    ],
+    "payoff": "Haunted fridge contained cake, case closed."
+  },
+  {
+    "id": "C043",
+    "hook": "He spilled the coffee. Again. She forgave him. Again",
+    "context": "romance-bestie",
+    "beats": [
+      "Coffee spills on the table.",
+      "Dramatic gasp, hands up.",
+      "He offers his croissant as apology.",
+      "She forgives, selfie peace treaty."
+    ],
+    "payoff": "Coffee forgiven, croissant accepted."
+  },
+  {
+    "id": "C044",
+    "hook": "The last bite fight, bestie edition",
+    "context": "romance-bestie",
+    "beats": [
+      "One bite of dessert remains.",
+      "Both claim they do not want it.",
+      "Both reach at the same time.",
+      "Bite splits, bestie rules win."
+    ],
+    "payoff": "Last bite split, bestie bond intact."
+  },
+  {
+    "id": "C045",
+    "hook": "Forgotten anniversary, apology chai",
+    "context": "romance-bestie",
+    "beats": [
+      "Calendar reminder pops, panic.",
+      "Flowers bought at record speed.",
+      "Chai made with extra love.",
+      "Forgiven before first sip."
+    ],
+    "payoff": "Apology chai works every time."
+  },
+  {
+    "id": "C046",
+    "hook": "She said five minutes. It has been forty",
+    "context": "romance-bestie",
+    "beats": [
+      "Getting ready, five minutes said.",
+      "Forty minutes pass, still ready-ing.",
+      "Final look appears, worth it.",
+      "Compliment delivered, delay forgiven."
+    ],
+    "payoff": "Five minutes, fashion edition."
+  },
+  {
+    "id": "C047",
+    "hook": "Bestie knows your order better than you",
+    "context": "romance-bestie",
+    "beats": [
+      "Cafe menu opens, confusion.",
+      "Bestie orders without asking.",
+      "Exact favourite arrives.",
+      "Bestie confirmed as life manager."
+    ],
+    "payoff": "Bestie order: always correct."
+  },
+  {
+    "id": "C048",
+    "hook": "The apology screenshot war",
+    "context": "romance-bestie",
+    "beats": [
+      "Small fight over chat.",
+      "Both type sorry, delete, retype.",
+      "Both send sorry together.",
+      "Fight ends, memes resume."
+    ],
+    "payoff": "Double sorry, instant peace."
+  },
+  {
+    "id": "C049",
+    "hook": "Rating street food until we find a 10/10 dosa",
+    "context": "travel",
+    "beats": [
+      "First dosa stall, rating begins.",
+      "Crisp test, chutney test.",
+      "Score: eight, search continues.",
+      "Third stall hits ten, celebration."
+    ],
+    "payoff": "Ten on ten dosa found, mission complete."
+  },
+  {
+    "id": "C050",
+    "hook": "PG hunting in Bengaluru, episode one",
+    "context": "travel",
+    "beats": [
+      "First PG: photos lied.",
+      "Second PG: room is a cupboard.",
+      "Third PG: sunlight and space.",
+      "Booked before anyone else sees it."
+    ],
+    "payoff": "PG found, sunlight included."
+  },
+  {
+    "id": "C051",
+    "hook": "Metro diaries: one stop, full drama",
+    "context": "travel",
+    "beats": [
+      "Metro arrives, crowd surges.",
+      "One seat opens, three contenders.",
+      "Grandma gets the seat, all smile.",
+      "Next stop, drama resets."
+    ],
+    "payoff": "Seat drama resolved with respect."
+  },
+  {
+    "id": "C052",
+    "hook": "Jaipur morning: kachori trail",
+    "context": "travel",
+    "beats": [
+      "Sunrise at the old city gate.",
+      "First kachori, rating high.",
+      "Lassi stop, rating higher.",
+      "Trail ends with jalebi victory."
+    ],
+    "payoff": "Kachori trail: fully successful."
+  },
+  {
+    "id": "C053",
+    "hook": "Monsoon road trip, wiper edition",
+    "context": "travel",
+    "beats": [
+      "Car starts, rain starts harder.",
+      "Wipers fight bravely.",
+      "Chai stop under a tin roof.",
+      "Rain stops, rainbow appears."
+    ],
+    "payoff": "Road trip saved by chai stop."
+  },
+  {
+    "id": "C054",
+    "hook": "Airport diaries: gate changed again",
+    "context": "travel",
+    "beats": [
+      "Boarding pass printed, gate twelve.",
+      "Announcement: gate changed to forty.",
+      "Sprint across terminal begins.",
+      "Reached, flight delayed anyway."
+    ],
+    "payoff": "Gate sprint complete, flight delayed."
+  },
+  {
+    "id": "C055",
+    "hook": "You pick our next outfit. Wrong answers only",
+    "context": "challenge",
+    "beats": [
+      "Outfit options shown to audience.",
+      "Comments flood with chaos.",
+      "Wildest outfit wins the vote.",
+      "Worn proudly, comments explode."
+    ],
+    "payoff": "Wrong answers won, outfit legendary."
+  },
+  {
+    "id": "C056",
+    "hook": "Guess the price: PG edition",
+    "context": "challenge",
+    "beats": [
+      "Room shown, price hidden.",
+      "Guesses range from cheap to crore.",
+      "Real price revealed, shock.",
+      "Winner gets shoutout, losers get chai."
+    ],
+    "payoff": "Price guessed, nobody believed it."
+  },
+  {
+    "id": "C057",
+    "hook": "Rank these 5 chai stalls. Fight in comments",
+    "context": "challenge",
+    "beats": [
+      "Five stalls, five tastings.",
+      "Rankings announced with drama.",
+      "Comments disagree loudly.",
+      "Rematch demanded by audience."
+    ],
+    "payoff": "Rankings final, rematch scheduled."
+  },
+  {
+    "id": "C058",
+    "hook": "Would you rather: no WiFi or no chai?",
+    "context": "challenge",
+    "beats": [
+      "Question drops, silence.",
+      "Team WiFi argues first.",
+      "Team chai argues louder.",
+      "Vote ends in a tie, both kept."
+    ],
+    "payoff": "Tie declared, WiFi and chai both survive."
+  },
+  {
+    "id": "C059",
+    "hook": "We recreate your funniest comment. Tomorrow",
+    "context": "challenge",
+    "beats": [
+      "Funniest comment selected.",
+      "Scene recreated with full drama.",
+      "Commenter tagged, reaction priceless.",
+      "Next comment hunt begins."
+    ],
+    "payoff": "Comment recreated, audience hooked."
+  },
+  {
+    "id": "C060",
+    "hook": "Two truths and a lie: roommate edition",
+    "context": "challenge",
+    "beats": [
+      "Three statements announced.",
+      "Roommate guesses confidently.",
+      "Lie revealed, shock face.",
+      "Rematch demanded instantly."
+    ],
+    "payoff": "Lie caught, rematch booked."
+  }
+]
